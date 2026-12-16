@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rối lượng tử và máy tính lượng tử</title>
+  <link rel="stylesheet" href="deck.css">
+</head>
+<body>
+  <main id="deck-viewport" class="deck-viewport">
+    <div id="deck-stage" class="deck-stage"></div>
+  </main>
+
+  <div class="deck-nav" role="group" aria-label="Điều hướng slide">
+    <button type="button" id="nav-prev" class="nav-btn" aria-label="Slide trước">‹</button>
+    <button type="button" id="nav-next" class="nav-btn" aria-label="Slide tiếp theo">›</button>
+  </div>
+
+  <section id="notes-drawer" class="notes-drawer" aria-label="Ghi chú người nói" aria-hidden="true">
+    <div class="notes-header">
+      <span id="notes-slide-label">Ghi chú</span>
+      <span class="notes-hint">Phím N: ẩn/hiện ghi chú · F: toàn màn hình</span>
+    </div>
+    <p id="notes-body" class="notes-body"></p>
+  </section>
+
+  <script src="slides.js"></script>
+  <script src="deck.js"></script>
+</body>
+</html>

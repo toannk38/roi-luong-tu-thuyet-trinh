@@ -1,0 +1,6 @@
+# PDF paper (~45 MB) chỉ lưu ở máy; danh mục + link Drive ở tai_lieu/danh_muc_papers.md
+tai_lieu/papers/*.pdf
+# Hình gốc webp (~8 MB) chỉ lưu ở máy; bản thu nhỏ dùng cho slide ở noi_dung/hinh/
+tai_lieu/hinh_goc/
+build/node_modules/
+build/package-lock.json
