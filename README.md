@@ -5,6 +5,8 @@ Thời lượng: 25 phút trình bày + 5 phút hỏi đáp. Nhóm trình bày m
 
 ## Sản phẩm
 
+**Xem slide trực tuyến:** https://toannk38.github.io/roi-luong-tu-thuyet-trinh/html/ (phím ← → chuyển slide, `N` ghi chú, `F` toàn màn hình)
+
 | File | Dùng để |
 |---|---|
 | `dist/roi-luong-tu.pptx` | Trình chiếu bằng PowerPoint / LibreOffice; ghi chú người nói nằm trong phần Notes của từng slide |
